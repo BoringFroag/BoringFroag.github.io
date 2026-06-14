@@ -1,0 +1,41 @@
+body {
+    background-color: #f5ede0; /* Màu nền giấy cũ */
+    background-image: radial-gradient(#dcd5c9 1px, transparent 1px);
+    background-size: 20px 20px; /* Tạo hiệu ứng lưới */
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.container { width: 400px; text-align: center; }
+
+.link-card {
+    display: block;
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border: 2px solid #000;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    box-shadow: 4px 4px 0px #000; /* Hiệu ứng đổ bóng cứng */
+    transition: 0.2s;
+}
+
+.link-card:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0px #000; }
+
+/* Màu sắc từng khối */
+.yellow { background-color: #ffde59; }
+.blue { background-color: #4a90e2; }
+.pink { background-color: #ff6f61; }
+.green { background-color: #00c896; }
+
+.socials button {
+    margin: 5px;
+    padding: 10px 15px;
+    border: 2px solid #000;
+    border-radius: 6px;
+    background: white;
+    box-shadow: 3px 3px 0px #000;
+}
